@@ -1,0 +1,64 @@
+p1 {
+    color: red;
+}
+p2 {
+    color: blue;
+}
+p3 {
+     color: green;
+}
+p4 {
+      color: yellow;
+}
+p5 {
+       color: pink;
+}
+
+p6 {
+    color: #ff0000;
+    background-color: #008000;
+}
+p7 {
+    color: #0000ff;
+    background-color: #ff0000;
+}
+p8 {
+     color: #008000;
+     background-color: #0000ff;
+}
+p9 {
+    color: rgb(100, 300, 500);
+}
+p10 {
+    color: rgb(700, 200, 100);
+}
+p11 {
+    color: rgb(100, 1000, 100);
+}
+p12 {
+    color: rgba(200, 100, 200, 0.2);
+}
+p13 {
+    color: rgba(800, 100, 100, 0.5);
+}
+p14 {
+    color: rgba(500, 100, 900, 0.8);
+}
+p15 {
+    color: hsl(50, 150%, 50%);
+}
+p16 {
+    color: hsl(200, 100%, 70%);
+}
+p17 {
+    color: hsl(500, 50%, 50%);
+}
+p18 {
+    color: hsla(50, 150%, 50%, 0.3);
+}
+p19 {
+    color: hsla(200, 100%, 70%, 0.6);
+}
+p20 {
+    color: hsla(500, 50%, 50%, 0.9);
+}
